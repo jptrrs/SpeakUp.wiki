@@ -4,7 +4,15 @@ This wiki will help you creating your own dialogues for the SpeakUp mod.
 
 ## Table of contents
 ### **1. What is XML?**  
-### **1. What is XML?**  
-### **1. What is XML?**  
-### **1. What is XML?**  
-### **1. What is XML?**  
+### **2. Basic concepts**  
+### **3. Basic template for opening sentences**  
+### **4. Basic template for reactions**  
+### **5. Conditioned lines**  
+### **6. Wildcards**  
+### **7. Wildcards rules**  
+### **8. Wildcards use to simulate an "OR" logical operator**  
+### **9. Wildcards use for more variety**  
+### **10. Random line selection basic mechanism and priorities**  
+### **11. "NOT" operator by using priorities**  
+### **12. Probabilities**  
+### **13. Parameters list**  
