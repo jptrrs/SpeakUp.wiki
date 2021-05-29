@@ -12,7 +12,7 @@ This wiki will help you creating your own dialogues for the SpeakUp mod.
 ### **7. [Wildcards rules](https://github.com/jptrrs/SpeakUp/wiki/7.-Wildcard-rules)**  
 ### **8. [Wildcards use to simulate an "OR" logical operator](https://github.com/jptrrs/SpeakUp/wiki/8.-Wildcards-use-to-simulate-an-%22OR%22-logical-operator)**  
 ### **9. [Wildcards use for more variety](https://github.com/jptrrs/SpeakUp/wiki/9.-Wildcards-use-for-more-variety)**  
-### **10. Random line selection basic mechanism and priorities**  
+### **10. [Random line selection basic mechanism and priorities] (https://github.com/jptrrs/SpeakUp/wiki/10.-Random-line-selection-basic-mechanism-and-priorities)**  
 ### **11. "NOT" operator by using priorities**  
 ### **12. Probabilities**  
 ### **13. Parameters list**  
