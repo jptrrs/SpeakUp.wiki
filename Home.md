@@ -7,7 +7,7 @@ This wiki will help you creating your own dialogues for the SpeakUp mod.
 ### **2. [Basic concepts](https://github.com/jptrrs/SpeakUp/wiki/2.-Basic-concepts)**  
 ### **3. [Basic template for opening sentences](https://github.com/jptrrs/SpeakUp/wiki/3.-Basic-template-for-opening-sentences)**  
 ### **4. [Basic template for reactions](https://github.com/jptrrs/SpeakUp/wiki/4.-Basic-template-for-reactions)**  
-### **5. Conditioned lines**  
+### **5. [Conditioned lines](https://github.com/jptrrs/SpeakUp/wiki/5.-Conditioned-lines)**  
 ### **6. Wildcards**  
 ### **7. Wildcards rules**  
 ### **8. Wildcards use to simulate an "OR" logical operator**  
