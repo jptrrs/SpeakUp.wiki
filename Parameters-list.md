@@ -59,3 +59,18 @@ Checks if the pawn is seating on some furniture. Possibile values are `Yes` and 
 # Other parameters
 ## `DAYPERIOD`
 Possible values are: `morning`, `afternoon`, `evening`, `night`.
+
+### `HOUR`
+Possible values are integers between 0 and 23.
+
+## `NEAREST_`
+This prefix is used with postfix to return the specified world object type that is nearest to the initiator pawn. Possibile postfixes for now are: `art`, `plant`.
+Example: `NEAREST_plant` returns the nearest plant type object nearest to the initiator pawn.
+
+## `OUTDOORS`
+Checks if the initiator pawn is outdoors. Possibile values are `Yes` and `No`.
+
+## `TEMPERATURE`
+
+## `WEATHER`
+Possible values are: `clear`, `fog`, `rain`, `dry thunderstorm`, `rainy thunderstorm`, `foggy rain`, `hard snow`, `soft snow`, `flashstorm`.
