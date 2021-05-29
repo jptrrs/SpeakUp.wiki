@@ -2,7 +2,7 @@ This list is incomplete and shall be updated and expanded as more related vanill
 
 # `INITIATOR_` and `RECIPIENT_`  
 These prefixes are largely used to refer to pawn-related data. Here's a partial list of elements you can write just after these prefixes.  
-Most of the entries are self-explanatory, and the ones I believe to be most important have a larger header.
+Most of the entries are self-explanatory, and those I believe to be the main ones are shown in a larger font.
 
 ### `age` / `chronologicalAge`
 
@@ -20,7 +20,7 @@ Returns the higher passion of the pawn. In case of ties, the choice is random am
 ## `jobDefName`  
 It's the generic name of a particular job being executed by the pawn. A more specific ID is contained in the related `jobText` parameter.  
 I don't have the full list - what I know I deduced during debugging sessions.  
-Here's a very partial list of `jobDefName`s:  
+Here's a very partial list of `jobDefName` options:  
 BuildRoof, Clean, CutPlant, FinishFrame (build structures), GotoWander, HaulToContainer, HaulToCell, Hunt, Ingest, LayDown (going to lay down/laying down), Pray, Wait_Wander, Research, Skygaze, SocialRelax, Sow, StandAndBeSociallyActive
 
 ## `mood`
@@ -64,7 +64,7 @@ Possible values are: `morning`, `afternoon`, `evening`, `night`.
 Possible values are integers between 0 and 23.
 
 ## `NEAREST_`
-This prefix is used with postfix to return the specified world object type that is nearest to the initiator pawn. Possibile postfixes for now are: `art`, `plant`.
+This prefix is used with a postfix to return the specified world object type that is nearest to the initiator pawn. Possibile postfixes for now are: `art`, `plant`.  
 Example: `NEAREST_plant` returns the nearest plant type object nearest to the initiator pawn.
 
 ## `OUTDOORS`
