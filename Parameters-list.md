@@ -21,4 +21,4 @@ Returns the higher passion of the pawn.
 
 ## `nameDef`
 
-### nameFull
+### `nameFull`
