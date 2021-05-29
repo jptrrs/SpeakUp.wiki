@@ -15,10 +15,47 @@ Example: `INITIATOR_bestSkill==animals`
 Possible values: Male, Female.
 
 ### `higherPassion`
-Returns the higher passion of the pawn.
+Returns the higher passion of the pawn. In case of ties, the choice is random among the tied skills.
+
+## `jobDefName`  
+It's the generic name of a particular job being executed by the pawn. A more specific ID is contained in the related `jobText` parameter.  
+I don't have the full list - what I know I deduced during debugging sessions.  
+Here's a very partial list of `jobDefName`s:  
+BuildRoof, Clean, CutPlant, FinishFrame (build structures), GotoWander, HaulToContainer, HaulToCell, Hunt, Ingest, LayDown (going to lay down/laying down), Pray, Wait_Wander, Research, Skygaze, SocialRelax, Sow, StandAndBeSociallyActive
 
 ## `mood`
 
 ## `nameDef`
 
 ### `nameFull`
+
+### `pronoun` / `possessive` / `objective`  
+For a female pawn, these equal to she, her and her respectively.  
+For a male pawn, these equal to he, his and him respectively.
+
+## `thoughtDefName`  
+It refers to the DefName of a pawn's thought. Listing all the possible pawn's thoughts (even if we just consider vanilla only) would be too long and it's currently out of the scope of this wiki.  
+Nonetheless, if you wish to find out more details, you can open the XML documents available in the [...]`\RimWorld\Data\Core\Defs\InteractionDefs` game folder. You can check other `Defs` sub-folders, too, for anything related with the _interaction_ keyword.  
+For each `thoughtDefName` there is a `thoughtText` associated, which refers to the description of the thought.  
+Example: `INITIATOR_thoughtDefName==SleptOnGround`
+
+### `title`
+
+## `trait`
+The full traits list (at least for the vanilla ones) is available [here](https://rimworldwiki.com/wiki/Traits#cite_ref-NotListed_2-3). You can use the names listed there, but with the first letter in lower case.  
+Example: `RECIPIENT_trait==wimp`
+
+## `[skill]_level`
+The full vanilla skill list is: shooting, melee, construction, mining, cooking, plants, animals, crafting, artistic, medical, social, intellectual.  
+Example: `RECIPIENT_cooking_level>=5`
+
+## `[skill]_passion`
+The possible values are: `None`, `Minor`, `Major`.  
+Example: `INITIATOR_animals_passion==Minor`
+
+### `seated`
+Checks if the pawn is seating on some furniture. Possibile values are `Yes` and `No`.
+
+# Other parameters
+## `DAYPERIOD`
+Possible values are: `morning`, `afternoon`, `evening`, `night`.
