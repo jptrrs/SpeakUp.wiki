@@ -15,4 +15,4 @@ This wiki will help you creating your own dialogues for the SpeakUp mod.
 ### **10. [Random line selection basic mechanism and priorities](https://github.com/jptrrs/SpeakUp/wiki/10.-Random-line-selection-basic-mechanism-and-priorities)**  
 ### **11. ["NOT" operator by using priorities](https://github.com/jptrrs/SpeakUp/wiki/11.-%22NOT%22-operator-by-using-priorities)**
 ### **12. [Probabilities](https://github.com/jptrrs/SpeakUp/wiki/12.-Probabilities)**  
-### **13. Parameters list**  
+### **13. [Parameters list](https://github.com/jptrrs/SpeakUp/wiki/13.-Parameters-list)**  
