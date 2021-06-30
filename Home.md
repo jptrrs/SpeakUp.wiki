@@ -3,6 +3,7 @@
 This wiki will help you creating your own dialogues for the SpeakUp mod.  
 
 ## Table of contents
+### **0. [How to submit your lines](https://github.com/jptrrs/SpeakUp/wiki/00.-How-to-submit-your-lines)**
 ### **1. [What is XML?](https://github.com/jptrrs/SpeakUp/wiki/01.-What-is-XML%3F)**  
 ### **2. [Basic concepts](https://github.com/jptrrs/SpeakUp/wiki/02.-Basic-concepts)**  
 ### **3. [Basic template for opening sentences](https://github.com/jptrrs/SpeakUp/wiki/03.-Basic-template-for-opening-sentences)**  
